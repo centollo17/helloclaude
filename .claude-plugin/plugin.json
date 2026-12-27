@@ -1,0 +1,9 @@
+{
+  "name": "helloclaude",
+  "version": "1.0.0",
+  "description": "Sets up Claude around you: it interviews you about your work, learns how you write if you let it, and hands you a ready-to-use configuration.",
+  "author": { "name": "centollo17", "url": "https://github.com/centollo17" },
+  "homepage": "https://github.com/centollo17/helloclaude",
+  "repository": "https://github.com/centollo17/helloclaude",
+  "keywords": ["onboarding", "personalization", "setup", "privacy"]
+}

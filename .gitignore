@@ -1,0 +1,8 @@
+__pycache__/
+dist/
+.pytest_cache/
+style-traits.md
+rasgos-estilo.md
+mi-perfil-claude.md
+my-claude-profile.md
+meu-perfil-claude.md
